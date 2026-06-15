@@ -1,0 +1,113 @@
+res://Dialog System/Dialog Node Picker/dialog_node_picker_button.tscn
+res://Dialog System/Dialog Node Picker/node_picker.tscn
+res://Dialog System/Dialog Nodes/dialog_text_node.tscn
+res://Dialog System/Dialog Nodes/end_node.tscn
+res://Dialog System/Dialog Nodes/start_node.tscn
+res://Dialog System/Editor UI/save_ui.tscn
+res://Dialog System/UI/dialog_text.tscn
+res://Dialog System/UI/dialog_ui.tscn
+res://Environment/SurfaceDictionary.tres
+res://Inventory System/InventoryUI/inventoryUI.tscn
+res://Inventory System/InventoryUI/inventory_slot.tscn
+res://Inventory System/InventoryUI/quantity_selector.tscn
+res://Inventory System/Item Drops/ItemDrop.tscn
+res://Inventory System/Items/Ammo/9mm_bullet.tres
+res://Inventory System/Items/Weapons/Fists.tres
+res://Inventory System/Items/Weapons/Remmington.tres
+res://NPC/Move States/Chase.tres
+res://NPC/Move States/Flee.tres
+res://NPC/Move States/Strafe.tres
+res://NPC/Personalities/tempered.tres
+res://NPC/npc_ui_bars.tscn
+res://Player/Movement States/crouchState.tres
+res://Player/Movement States/idleState.tres
+res://Player/Movement States/runState.tres
+res://Player/player_ui.tscn
+res://Prefabs/Body Parts/xbot_joints.tscn
+res://Prefabs/Body Parts/xbot_surface.tscn
+res://Prefabs/Body Parts/ybot_joints.tscn
+res://Prefabs/Body Parts/ybot_surface.tscn
+res://Prefabs/Hitbox/hitbox.tscn
+res://Prefabs/Projectiles/bullet_projectile.tscn
+res://Prefabs/Projectiles/hitscan_projectile.tscn
+res://Prefabs/character.tscn
+res://Prefabs/enemy.tscn
+res://Prefabs/floor.tscn
+res://Prefabs/humanoid_mesh.tscn
+res://Prefabs/weapon.tscn
+res://Scenes/test_scene.tscn
+res://Scripts/RPG System/Faction System/Factions/enemy_faction.tres
+res://Scripts/RPG System/Faction System/Factions/player_faction.tres
+res://Scripts/RPG System/Status Effects/crouch_modifier.tres
+res://Scripts/RPG System/Status Effects/sprint_modifier.tres
+res://Scripts/RPG System/Status Effects/strafe_modifier.tres
+res://Weapon System/UI/reload_bar.tscn
+res://Weapon System/Weapon Animations/fist_animations.tres
+res://Weapon System/Weapon Animations/rifle_animations.tres
+res://DialogEditor.tscn
+res://Inventory System/Inventory/InventoryData.cs
+res://Models/Weapons/Meshes/remmignton.tres
+res://Scripts/RPG System/WeaponManager.cs
+res://Dialog System/DialogTransitionData.cs
+res://Player/CharacterController.cs
+res://Inventory System/InventoryUI/SlotButton.cs
+res://Dialog System/DialogEditor.cs
+res://Scripts/Hitbox/Hitbox.cs
+res://Scripts/Projectile/Projectile.cs
+res://Inventory System/Inventory/InventoryManager.cs
+res://Dialog System/Dialog Node Picker/DialogNodePicker.cs
+res://Environment/SurfaceManager.cs
+res://Scripts/Projectile/Projectile_hitscan.cs
+res://Inventory System/Item Types/Weapon.cs
+res://Scripts/RPG System/Faction System/FactionManager.cs
+res://Dialog System/Editor UI/SaveButton.cs
+res://Inventory System/InventoryUI/InventoryUI.cs
+res://Player/InputHandler.cs
+res://Scripts/TimerBar.cs
+res://Scripts/BulletManager.cs
+res://Weapon System/Weapon Sounds/WeaponSound.cs
+res://Scripts/AnimationController.cs
+res://Player/Movement States/MovementState.cs
+res://Inventory System/InventoryUI/QuantitySelector.cs
+res://Scripts/Utility/Follow.cs
+res://Scripts/RPG System/Stat/StatModifier.cs
+res://NPC/Move States/NPCMoveState.cs
+res://Player/UImanager.cs
+res://Environment/SurfaceData.cs
+res://Scripts/RPG System/Stat/Stat.cs
+res://NPC/NPC_pathfinding.cs
+res://Inventory System/InventoryUI/TabManager.cs
+res://Inventory System/Inventory/SlotData.cs
+res://Weapon System/Weapon Animations/WeaponAnimations.cs
+res://Inventory System/Item Types/MeeleWeapon.cs
+res://Scripts/camera.cs
+res://NPC/NPC_UImanager.cs
+res://Scripts/Utility/ScaledTimer.cs
+res://Scripts/Utility/SizeTool.cs
+res://Inventory System/Item Drops/ItemDrop.cs
+res://Scripts/EnvironmentQuery.cs
+res://Scripts/Projectile/Projectile_bullet.cs
+res://Audio/Sound System/Sound.cs
+res://Environment/SurfaceCollection.cs
+res://NPC/CharacterSheet.cs
+res://Dialog System/Dialog Node Picker/DialogNodePickerButton.cs
+res://Inventory System/InventoryUI/TabButton.cs
+res://Scripts/RPG System/Status Effects/ModStat.cs
+res://Inventory System/Item Types/RangedWeapon.cs
+res://NPC/AI.cs
+res://NPC/Humanoid State/HumanoidState.cs
+res://Scripts/Game.cs
+res://Audio/Sound System/SoundEmitter.cs
+res://Dialog System/DialogNode.cs
+res://Scripts/RPG System/AttackInfo.cs
+res://Inventory System/Inventory/Inventory.cs
+res://MeshSelection.cs
+res://Dialog System/Dialog Nodes/DialogTextNode.cs
+res://Scripts/RPG System/CharacterStatus.cs
+res://Scripts/RPG System/Faction System/Faction.cs
+res://Inventory System/Item Types/Item.cs
+res://Scripts/RPG System/StatusEffect.cs
+res://Dialog System/Editor UI/SaveUi.cs
+res://Scripts/CombatManager.cs
+res://NPC/Personalities/Personality.cs
+res://NPC/NPC_AI.cs

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Personality" load_steps=2 format=3 uid="uid://pt3fm0jtxe4b"]
+
+[ext_resource type="Script" uid="uid://bbfhkjlygnrcu" path="res://NPC/Personalities/Personality.cs" id="1_76ag7"]
+
+[resource]
+script = ExtResource("1_76ag7")
+healthDangerMax = 60.0
+staminaDangerMax = 10.0
+ammoDangerMax = 10.0
+exposureDanger = 10.0
+exposureDangerMax = 30.0
+hideTreshold = 50.0
+maxHideTime = 20.0
+hideCooldown = 5.0
+reloadTreshold = 100.0
+maxInvestigationTime = 5.0
+targetFocus = 2.0
+distanceWeight = 1.0
+healthWeight = 1.0
+sightWeight = 1.0

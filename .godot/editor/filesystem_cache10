@@ -1,0 +1,260 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1756805675
+default_bus_layout.tres::AudioBusLayout/AudioBusLayout::1887080775104485230::1730386469::0::1::::<><><>0<>0<><>::
+DialogEditor.tscn::PackedScene/PackedScene::3913564079513040463::1729098187::0::1::::<><><>0<>0<><>::res://Dialog System/DialogEditor.cs<>uid://q88acle5uvar::::res://Dialog System/Dialog Node Picker/node_picker.tscn<>uid://dmxau1kn6kw0a::::res://Dialog System/Editor UI/Bin_icon.png<>res://Dialog System/Editor UI/SaveButton.cs<>uid://bxqxuck23k2n3::::res://Dialog System/Editor UI/save_ui.tscn
+icon.svg::CompressedTexture2D/CompressedTexture2D::7380225144810364815::1716826766::1756805656::1::::<><><>0<>0<>17aa2fe9ffa09e44566b07af2c40015c<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.s3tc.ctex::
+MeshSelection.cs::CSharpScript/CSharpScript::1733699885492029859::1730987125::0::1::::<>Node3D<><>0<>1<><>::
+::res://addons/::1728661809
+::res://addons/godot-jolt/::1756805654
+godot-jolt.gdextension::GDExtension/GDExtension::1193521259884157500::1723726616::0::1::::<><><>0<>0<><>::
+LICENSE.txt::TextFile/TextFile::-1::1723726616::0::1::::<><><>0<>0<><>::
+THIRDPARTY.txt::TextFile/TextFile::-1::1723726616::0::1::::<><><>0<>0<><>::
+::res://addons/godot-jolt/android/::1723748544
+::res://addons/godot-jolt/ios/::1723748544
+::res://addons/godot-jolt/ios/godot-jolt_ios.framework/::1723748544
+::res://addons/godot-jolt/ios/godot-jolt_ios_editor.framework/::1723748544
+::res://addons/godot-jolt/linux/::1723748544
+::res://addons/godot-jolt/macos/::1723748544
+::res://addons/godot-jolt/macos/godot-jolt_macos.framework/::1723748544
+::res://addons/godot-jolt/macos/godot-jolt_macos.framework/_CodeSignature/::1723734098
+::res://addons/godot-jolt/macos/godot-jolt_macos.framework/Resources/::1723734098
+::res://addons/godot-jolt/macos/godot-jolt_macos_editor.framework/::1723748544
+::res://addons/godot-jolt/macos/godot-jolt_macos_editor.framework/_CodeSignature/::1723734098
+::res://addons/godot-jolt/macos/godot-jolt_macos_editor.framework/Resources/::1723734098
+::res://addons/godot-jolt/windows/::1739602435
+::res://Animations/::1716826848
+::res://Animations/Humanoid/::1728115706
+::res://Animations/Humanoid/Fists/::1729166981
+fist_crouching_backward.res::Animation/Animation::8698971740684445306::1727800837::0::1::::<><><>0<>0<><>::
+fist_crouching_backward_left.res::Animation/Animation::3805589708429513331::1727800837::0::1::::<><><>0<>0<><>::
+fist_crouching_backward_right.res::Animation/Animation::1812034553149398211::1727800837::0::1::::<><><>0<>0<><>::
+fist_crouching_forward.res::Animation/Animation::3906282661167383029::1727800837::0::1::::<><><>0<>0<><>::
+fist_crouching_forward_left.res::Animation/Animation::4292937896356398251::1727800837::0::1::::<><><>0<>0<><>::
+fist_crouching_forward_right.res::Animation/Animation::6400993243512735923::1727800837::0::1::::<><><>0<>0<><>::
+fist_crouching_idle.res::Animation/Animation::6416721608696697772::1727800837::0::1::::<><><>0<>0<><>::
+fist_crouching_left.res::Animation/Animation::5496194075485426292::1727800837::0::1::::<><><>0<>0<><>::
+fist_crouching_right.res::Animation/Animation::658235097394471442::1727800837::0::1::::<><><>0<>0<><>::
+fist_draw.res::Animation/Animation::4957499632402983773::1728055706::0::1::::<><><>0<>0<><>::
+fist_standing_backward.res::Animation/Animation::1063242839712775869::1727800097::0::1::::<><><>0<>0<><>::
+fist_standing_backward_left.res::Animation/Animation::3413247496658241233::1727800097::0::1::::<><><>0<>0<><>::
+fist_standing_backward_right.res::Animation/Animation::6912628682591557755::1727800097::0::1::::<><><>0<>0<><>::
+fist_standing_forward.res::Animation/Animation::4526114899554850682::1727800097::0::1::::<><><>0<>0<><>::
+fist_standing_forward_left.res::Animation/Animation::4473736123209781157::1727800097::0::1::::<><><>0<>0<><>::
+fist_standing_forward_right.res::Animation/Animation::4254489873462993010::1727800097::0::1::::<><><>0<>0<><>::
+fist_standing_idle.res::Animation/Animation::6561765127694368717::1727800097::0::1::::<><><>0<>0<><>::
+fist_standing_left.res::Animation/Animation::4090987099782312450::1727800097::0::1::::<><><>0<>0<><>::
+fist_standing_right.res::Animation/Animation::6298023707842169095::1727800097::0::1::::<><><>0<>0<><>::
+punch1.res::Animation/Animation::8217801873303056380::1728285974::0::1::::<><><>0<>0<><>::
+punch2.res::Animation/Animation::8116247739489449252::1728310945::0::1::::<><><>0<>0<><>::
+punch3.res::Animation/Animation::6962148577726090554::1729166981::0::1::::<><><>0<>0<><>::
+::res://Animations/Humanoid/Libraries/::1756805659
+draw_rifle.glb::PackedScene/PackedScene::3289352655471406910::1726414230::1756805658::1::::<><><>0<>0<>f820db96f9b5a415bfd649b30cf82d10<>res://.godot/imported/draw_rifle.glb-db3995492137ced2a8747dfefdbbf396.scn::uid://bfc31g2k6d4mg::::res://Animations/Humanoid/Rifle/draw_rifle.res<>uid://iah11a81nqla::::res://Animations/Humanoid/Rifle/draw_rifle1.res
+pistol_anim.glb::AnimationLibrary/AnimationLibrary::7261018808257820271::1719497132::1756805657::1::::<><><>0<>0<>e9754b6233762f6bd9b6bce640109f58<>res://.godot/imported/pistol_anim.glb-9e846304d848f05f4cab9652f81f5c21.res::
+rifle_anim.glb::PackedScene/PackedScene::3575202533209700672::1726409663::1756805659::1::::<><><>0<>0<>4d06c1a5b39fcfc09e44b2fd34a1de79<>res://.godot/imported/rifle_anim.glb-9a7895b9cb9a1d7414ee571a0a1f0a64.scn::
+rifle_idle.glb::PackedScene/PackedScene::4067754012101259012::1722017772::1756805659::1::::<><><>0<>0<>328bdddc2a7a956aae21324f74d207e2<>res://.godot/imported/rifle_idle.glb-42f52b1c5fa729e1a0ff35f60b738979.scn::uid://bv6l3brccmg7g::::res://Animations/Humanoid/Rifle/rifle_idle.res
+::res://Animations/Humanoid/Rifle/::1756805659
+draw_rifle1.res::Animation::561983565836898910::1756805657::0::1::::<><><>0<>0<><>::
+draw_rifle.res::Animation::2743240521176123418::1756805657::0::1::::<><><>0<>0<><>::
+rifle_crouching_idle.res::Animation/Animation::1697694323596397982::1719498940::0::1::::<><><>0<>0<><>::
+rifle_crouching_walk_backward.res::Animation/Animation::2432345034384751973::1719498940::0::1::::<><><>0<>0<><>::
+rifle_crouching_walk_backward_left.res::Animation/Animation::5302988937877643287::1719498940::0::1::::<><><>0<>0<><>::
+rifle_crouching_walk_backward_right.res::Animation/Animation::483961015482038368::1719498940::0::1::::<><><>0<>0<><>::
+rifle_crouching_walk_forward.res::Animation/Animation::1818645695757900782::1719498940::0::1::::<><><>0<>0<><>::
+rifle_crouching_walk_forward_left.res::Animation/Animation::4266943379461370261::1719498940::0::1::::<><><>0<>0<><>::
+rifle_crouching_walk_forward_right.res::Animation/Animation::312751792932464856::1719498940::0::1::::<><><>0<>0<><>::
+rifle_crouching_walk_left.res::Animation/Animation::356300690981034161::1719498940::0::1::::<><><>0<>0<><>::
+rifle_crouching_walk_right.res::Animation/Animation::3259776556665860784::1719498940::0::1::::<><><>0<>0<><>::
+rifle_idle.res::Animation::3925100078496450782::1756805659::0::1::::<><><>0<>0<><>::
+rifle_jog.res::Animation/Animation::119995302747750889::1721899483::0::1::::<><><>0<>0<><>::
+rifle_sprint.res::Animation/Animation::2262173673123403188::1719931343::0::1::::<><><>0<>0<><>::
+rifle_standing_idle.res::Animation/Animation::5198761924647365479::1719498940::0::1::::<><><>0<>0<><>::
+rifle_walk_backward.res::Animation/Animation::8722754016258629285::1719498940::0::1::::<><><>0<>0<><>::
+rifle_walk_backward_left.res::Animation/Animation::4664669400813722178::1719498940::0::1::::<><><>0<>0<><>::
+rifle_walk_backward_right.res::Animation/Animation::8738594853138827705::1719498940::0::1::::<><><>0<>0<><>::
+rifle_walk_forward.res::Animation/Animation::533334405005929914::1719498940::0::1::::<><><>0<>0<><>::
+rifle_walk_forward_left.res::Animation/Animation::3920958179793638017::1719498940::0::1::::<><><>0<>0<><>::
+rifle_walk_forward_right.res::Animation/Animation::476521023835437023::1719498940::0::1::::<><><>0<>0<><>::
+rifle_walk_left.res::Animation/Animation::2119596888173210469::1719498940::0::1::::<><><>0<>0<><>::
+rifle_walk_right.res::Animation/Animation::8465981615489235415::1719498940::0::1::::<><><>0<>0<><>::
+::res://Animations/Humanoid/Unarmed/::1728115706
+crouched_walk.res::Animation/Animation::4013807377702947259::1717317209::0::1::::<><><>0<>0<><>::
+crouch_idle.res::Animation/Animation::5823158006153631917::1717185800::0::1::::<><><>0<>0<><>::
+idle.res::Animation/Animation::8141694914622208379::1715509815::0::1::::<><><>0<>0<><>::
+jump.res::Animation/Animation::6655427510632995113::1715467201::0::1::::<><><>0<>0<><>::
+rifle_aim.res::Animation/Animation::2660303153084476761::1715783171::0::1::::<><><>0<>0<><>::
+rifle_idle.res::Animation/Animation::889742871236581085::1715610696::0::1::::<><><>0<>0<><>::
+run.res::Animation/Animation::2026352304567179975::1719920642::0::1::::<><><>0<>0<><>::
+sprint.res::Animation/Animation::4419896990196375644::1719920316::0::1::::<><><>0<>0<><>::
+tpose.res::Animation/Animation::5936247536398572863::1715277151::0::1::::<><><>0<>0<><>::
+::res://Audio/::1730466938
+::res://Audio/SFX/::1730906036
+::res://Audio/SFX/Step SFX/::1756805656
+dirt_step.mp3::AudioStreamMP3/AudioStreamMP3::5848602908244772600::1730906051::1756805656::1::::<><><>0<>0<>7d5f5a9d17378b6254ae59c671f7c348<>res://.godot/imported/dirt_step.mp3-fa4383154bc1d62e356cac95ce85a9bb.mp3str::
+::res://Audio/SFX/Weapon SFX/::1756805656
+gunshot_1.mp3::AudioStreamMP3/AudioStreamMP3::2537282990415385970::1730389768::1756805656::1::::<><><>0<>0<>e44b678154906438181436f77ee712bd<>res://.godot/imported/gunshot_1.mp3-730088b5c5354c9acb26db700ba046dd.mp3str::
+::res://Audio/Sound System/::1756805655
+Sound.cs::CSharpScript/CSharpScript::1179335231721365608::1732127315::0::1::::Sound<>Resource<><>0<>0<><>::
+SoundEmitter.cs::CSharpScript/CSharpScript::8467819472920290764::1732126587::0::1::::<>AudioStreamPlayer3D<><>0<>0<><>::
+::res://Dialog System/::1756805655
+DialogEditor.cs::CSharpScript/CSharpScript::3389110998204580371::1729096635::0::1::::<>GraphEdit<><>0<>0<><>::
+DialogNode.cs::CSharpScript/CSharpScript::8699692337213710156::1725285473::0::1::::<>GraphNode<><>0<>0<><>::
+DialogTransitionData.cs::CSharpScript/CSharpScript::7567714907599741177::1725260445::0::1::::DialogTransitionData<>Resource<><>0<>0<><>::
+::res://Dialog System/Dialog Node Picker/::1756805655
+DialogNodePicker.cs::CSharpScript/CSharpScript::3811355641355125031::1729098185::0::1::::<>Control<><>0<>0<><>::
+DialogNodePickerButton.cs::CSharpScript/CSharpScript::2068434860439202473::1725011267::0::1::::<>Button<><>0<>0<><>::
+dialog_node_picker_button.tscn::PackedScene/PackedScene::7141246275372734009::1725030109::0::1::::<><><>0<>0<><>::res://Dialog System/Dialog Node Picker/DialogNodePickerButton.cs
+node_picker.tscn::PackedScene/PackedScene::1193149747115975077::1725519702::0::1::::<><><>0<>0<><>::uid://4eao6qvqh40u::::res://Dialog System/Editor UI/NodePickerBG.png<>res://Dialog System/Dialog Node Picker/DialogNodePicker.cs<>uid://c80jju6of51ar::::res://Dialog System/Dialog Node Picker/dialog_node_picker_button.tscn<>uid://bd4o287gtetsg::::res://Dialog System/Dialog Nodes/start_node.tscn<>uid://8q0f7ahaivuj::::res://Dialog System/Dialog Nodes/dialog_text_node.tscn<>uid://dqw5erhjeuwva::::res://Dialog System/Dialog Nodes/end_node.tscn
+::res://Dialog System/Dialog Nodes/::1756805655
+DialogTextNode.cs::CSharpScript/CSharpScript::8827968226611879347::1725287889::0::1::::<>GraphNode<><>0<>0<><>::
+dialog_text_node.tscn::PackedScene/PackedScene::2350790418974303141::1725519702::0::1::::<><><>0<>0<><>::res://Dialog System/Dialog Nodes/DialogTextNode.cs
+end_node.tscn::PackedScene/PackedScene::8329529416961409634::1725256862::0::1::::<><><>0<>0<><>::res://Dialog System/DialogNode.cs
+start_node.tscn::PackedScene/PackedScene::2657754206811573190::1725256862::0::1::::<><><>0<>0<><>::res://Dialog System/DialogNode.cs
+::res://Dialog System/Dialog Trees/::1725288176
+::res://Dialog System/Editor UI/::1756805656
+Bin_icon.png::CompressedTexture2D/CompressedTexture2D::8049045960644818698::1725026737::1756805656::1::::<><><>0<>0<>0b4e5798c6db6eb8ab70d9ee8a289cea<>res://.godot/imported/Bin_icon.png-00e2da07de3d2f1c079746ad8f578103.ctex::
+NodePickerBG.png::CompressedTexture2D/CompressedTexture2D::2043760631550406706::1725009022::1756805656::1::::<><><>0<>0<>6329d6a48b1476f60c72b2f137eec8b6<>res://.godot/imported/NodePickerBG.png-a8de944127979307e4af99c70cba86f7.ctex::
+SaveButton.cs::CSharpScript/CSharpScript::5929904277630373869::1725255927::0::1::::<>Button<><>0<>0<><>::
+SaveUi.cs::CSharpScript/CSharpScript::4879419879834193859::1725257245::0::1::::<>Control<><>0<>0<><>::
+save_ui.tscn::PackedScene/PackedScene::4035226459903871922::1725285332::0::1::::<><><>0<>0<><>::res://Dialog System/Editor UI/SaveUi.cs
+::res://Dialog System/UI/::1725255648
+dialog_text.tscn::PackedScene/PackedScene::3368086383360137204::1725007537::0::1::::<><><>0<>0<><>::
+dialog_ui.tscn::PackedScene/PackedScene::7169175696980198422::1725255648::0::1::::<><><>0<>0<><>::
+::res://Environment/::1756805655
+SurfaceCollection.cs::CSharpScript/CSharpScript::9105068599256474405::1730976382::0::1::::SurfaceCollection<>Resource<><>0<>0<><>::
+SurfaceData.cs::CSharpScript/CSharpScript::252625802884208706::1730980151::0::1::::SurfaceData<>Resource<><>0<>0<><>::
+SurfaceDictionary.tres::Resource/SurfaceCollection::2505915879663104040::1732128307::0::1::::<><><>0<>0<><>::res://Environment/SurfaceCollection.cs<>res://Environment/SurfaceData.cs<>res://Audio/Sound System/Sound.cs<>uid://cpldvusbsd5qi::::res://Audio/SFX/Step SFX/dirt_step.mp3
+SurfaceManager.cs::CSharpScript/CSharpScript::4106018215716540571::1730976658::0::1::::<>Node<><>0<>0<><>::
+::res://Inventory System/::1718720110
+::res://Inventory System/Inventory/::1756805655
+Inventory.cs::CSharpScript/CSharpScript::5352256385607732565::1719144433::0::1::::<>Node<><>0<>0<><>::
+InventoryData.cs::CSharpScript/CSharpScript::8699280945025941601::1739443153::0::1::::InventoryData<>Resource<><>0<>0<><>::
+InventoryManager.cs::CSharpScript/CSharpScript::9196871775961241276::1723967542::0::1::::<>Node<><>0<>0<><>::
+SlotData.cs::CSharpScript/CSharpScript::1530019964920233220::1718875764::0::1::::SlotData<>Resource<><>0<>0<><>::
+::res://Inventory System/InventoryUI/::1756805655
+InventoryUI.cs::CSharpScript/CSharpScript::8988806800837982576::1723977426::0::1::::<>Control<><>0<>0<><>::
+inventoryUI.tscn::PackedScene/PackedScene::6405826609990934690::1725030109::0::1::::<><><>0<>0<><>::res://Inventory System/InventoryUI/InventoryUI.cs<>uid://58fb6yrb4l2l::::res://Inventory System/InventoryUI/inventory_slot.tscn<>res://Inventory System/InventoryUI/TabManager.cs<>res://Inventory System/InventoryUI/TabButton.cs
+inventory_slot.tscn::PackedScene/PackedScene::2174096811856733797::1719490228::0::1::::<><><>0<>0<><>::res://Inventory System/InventoryUI/SlotButton.cs
+QuantitySelector.cs::CSharpScript/CSharpScript::7613506922924571911::1718261190::0::1::::<>Control<><>0<>0<><>::
+quantity_selector.tscn::PackedScene/PackedScene::357599322003676893::1725256862::0::1::::<><><>0<>0<><>::res://Inventory System/InventoryUI/QuantitySelector.cs
+SlotButton.cs::CSharpScript/CSharpScript::7687216447665567438::1718617707::0::1::::<>Button<><>0<>0<><>::
+TabButton.cs::CSharpScript/CSharpScript::7107859531645193710::1718357743::0::1::::<>Button<><>0<>0<><>::
+TabManager.cs::CSharpScript/CSharpScript::1228701873044117999::1718395718::0::1::::<>Control<><>0<>0<><>::
+::res://Inventory System/Item Drops/::1756805655
+ItemDrop.cs::CSharpScript/CSharpScript::7906569000096207382::1726661708::0::1::::<>StaticBody3D<><>0<>0<><>::
+ItemDrop.tscn::PackedScene/PackedScene::8806038159195091770::1727081858::0::1::::<><><>0<>0<><>::res://Inventory System/Inventory/Inventory.cs<>res://Inventory System/Item Drops/ItemDrop.cs<>res://Inventory System/Inventory/InventoryData.cs
+::res://Inventory System/Item Types/::1756805655
+Item.cs::CSharpScript/CSharpScript::2088362701748274932::1718875797::0::1::::Item<>Resource<><>0<>0<><>::
+MeeleWeapon.cs::CSharpScript/CSharpScript::4618998361289746566::1720528124::0::1::::<>Node<><>0<>0<><>::
+RangedWeapon.cs::CSharpScript/CSharpScript::8674913555420669399::1727076950::0::1::::RangedWeapon<>Weapon<><>0<>0<><>::
+Weapon.cs::CSharpScript/CSharpScript::4951019518177396670::1730390562::0::1::::Weapon<>Item<><>0<>0<><>::
+::res://Inventory System/Items/::1718113221
+::res://Inventory System/Items/Ammo/::1718395745
+9mm_bullet.tres::Resource/Item::7158048938483523764::1718395745::0::1::::<><><>0<>0<><>::res://Inventory System/Item Types/Item.cs
+::res://Inventory System/Items/Weapons/::1739443154
+Fists.tres::Resource/Weapon::8570665357717032467::1739443154::0::1::::<><><>0<>0<><>::res://Inventory System/Item Types/Weapon.cs<>uid://cjiw0gkhl4606::::res://Weapon System/Weapon Animations/fist_animations.tres<>res://Scripts/RPG System/AttackInfo.cs<>uid://dd3tvcy1qk677::::res://Prefabs/Hitbox/hitbox.tscn<>res://Scripts/RPG System/Stat/StatModifier.cs<>res://Weapon System/Weapon Sounds/WeaponSound.cs
+Remmington.tres::Resource/Weapon::7996810262578613259::1739443154::0::1::::<><><>0<>0<><>::uid://bje8b15nmali1::::res://Models/Weapons/Meshes/remmignton.tres<>uid://dw5gmmykinq12::::res://Weapon System/Weapon Animations/rifle_animations.tres<>res://Scripts/RPG System/Stat/StatModifier.cs<>res://Scripts/RPG System/AttackInfo.cs<>res://Inventory System/Item Types/Weapon.cs<>uid://5bsloyfedek8::::res://Prefabs/Projectiles/bullet_projectile.tscn<>res://Weapon System/Weapon Sounds/WeaponSound.cs<>uid://bcfcxeivsn10q::::res://Audio/SFX/Weapon SFX/gunshot_1.mp3<>res://Audio/Sound System/Sound.cs
+::res://Models/::1756805660
+tpose.res::Animation/Animation::4888763834180501914::1756805660::0::1::::<><><>0<>0<><>::
+::res://Models/Humanoid/::1756805660
+xbot.glb::PackedScene/PackedScene::2894773365204691225::1715277045::1756805660::1::::<><><>0<>0<>f628714dfd82ea0338cab1ebca271696<>res://.godot/imported/xbot.glb-9b1276a3761ca5f9746a7184b711c238.scn::uid://cbwfhxmkmrsf7::::res://models/tpose.res
+ybot.glb::PackedScene/PackedScene::6465691225402218119::1720168494::1756805660::1::::<><><>0<>0<>081c7704782a76389e3a6fba6aeb9062<>res://.godot/imported/ybot.glb-5fe857e6fd6aae9c1456f8484adf3711.scn::
+::res://Models/Weapons/::1756805660
+remmington.glb::PackedScene/PackedScene::6310923345397216586::1715783858::1756805660::1::::<><><>0<>0<>68a26154b656f06d22b4b29dff4025e6<>res://.godot/imported/remmington.glb-464ac47ac533867614a16e3bfebc75ef.scn::
+::res://Models/Weapons/Meshes/::1739443153
+remmignton.tres::ArrayMesh/ArrayMesh::3028384646564775606::1739443153::0::1::::<><><>0<>0<><>::
+::res://NPC/::1756805655
+AI.cs::CSharpScript/CSharpScript::1543936015870046264::1730633188::0::1::::<>Node<><>0<>0<><>::
+CharacterSheet.cs::CSharpScript/CSharpScript::5218768034334282905::1731871486::0::1::::<>CharacterBody3D<><>0<>0<><>::
+NPC_AI.cs::CSharpScript/CSharpScript::6638108112836273346::1732176771::0::1::::<>Node<><>0<>0<><>::
+NPC_pathfinding.cs::CSharpScript/CSharpScript::8380071211965000717::1731575362::0::1::::<>NavigationAgent3D<><>0<>0<><>::
+NPC_UImanager.cs::CSharpScript/CSharpScript::9203225731634647196::1731575371::0::1::::<>Node<><>0<>0<><>::
+npc_ui_bars.tscn::PackedScene/PackedScene::4015080900256370141::1731571492::0::1::::<><><>0<>0<><>::uid://cn3uuptsj0lx7::::res://Weapon System/UI/reload_bar.tscn
+::res://NPC/Humanoid State/::1756805655
+HumanoidState.cs::CSharpScript/CSharpScript::2223301997176981330::1726416555::0::1::::<>Resource<><>0<>0<><>::
+::res://NPC/Move States/::1756805655
+Chase.tres::Resource/NPCMoveState::8930720595156013852::1731313283::0::1::::<><><>0<>0<><>::res://NPC/Move States/NPCMoveState.cs
+Flee.tres::Resource/NPCMoveState::3448247528142873398::1731313283::0::1::::<><><>0<>0<><>::res://NPC/Move States/NPCMoveState.cs
+NPCMoveState.cs::CSharpScript/CSharpScript::5103204451699363271::1724872012::0::1::::NPCMoveState<>Resource<><>0<>0<><>::
+Strafe.tres::Resource/NPCMoveState::6376688146495637340::1731313283::0::1::::<><><>0<>0<><>::res://NPC/Move States/NPCMoveState.cs
+::res://NPC/Personalities/::1756805655
+Personality.cs::CSharpScript/CSharpScript::2467374783791845284::1732126457::0::1::::Personality<>Resource<><>0<>0<><>::
+tempered.tres::Resource/Personality::1093765506000137907::1729515066::0::1::::<><><>0<>0<><>::res://NPC/Personalities/Personality.cs
+::res://Player/::1756805655
+CharacterController.cs::CSharpScript/CSharpScript::4558633433159373622::1732128039::0::1::::<>Node<><>0<>0<><>::
+InputHandler.cs::CSharpScript/CSharpScript::9176810528100991507::1731596298::0::1::::<>Node<><>0<>0<><>::
+player_ui.tscn::PackedScene/PackedScene::4788812975436414525::1723108036::0::1::::<><><>0<>0<><>::
+UImanager.cs::CSharpScript/CSharpScript::7445037082129334716::1727956364::0::1::::<>Node<><>0<>0<><>::
+::res://Player/Movement States/::1756805655
+crouchState.tres::Resource/Resource::6320722154185951639::1717420318::0::1::::<><><>0<>0<><>::res://Player/Movement States/MovementState.cs
+idleState.tres::Resource/Resource::8519798867240147725::1716998304::0::1::::<><><>0<>0<><>::res://Player/Movement States/MovementState.cs
+MovementState.cs::CSharpScript/CSharpScript::3142134175602083153::1716998294::0::1::::<>Resource<><>0<>0<><>::
+runState.tres::Resource/Resource::1293809817141781759::1717173200::0::1::::<><><>0<>0<><>::res://Player/Movement States/MovementState.cs
+::res://Prefabs/::1739443153
+character.tscn::PackedScene/PackedScene::8748783251558971442::1732176773::0::1::::<><><>0<>0<><>::res://NPC/CharacterSheet.cs<>res://Player/CharacterController.cs<>uid://dxpyfrfpx0c4a::::res://Inventory System/Item Drops/ItemDrop.tscn<>res://Scripts/AnimationController.cs<>uid://bv40xnrbhcyhj::::res://Scripts/RPG System/Status Effects/sprint_modifier.tres<>uid://dfoic5sjcpjgm::::res://Scripts/RPG System/Status Effects/crouch_modifier.tres<>uid://bugw8nhlpa1wy::::res://Scripts/RPG System/Faction System/Factions/player_faction.tres<>res://Scripts/RPG System/WeaponManager.cs<>res://Player/InputHandler.cs<>uid://dl6ykc7s570w2::::res://Inventory System/Items/Weapons/Remmington.tres<>uid://cionnbk2veef0::::res://Scripts/RPG System/Status Effects/strafe_modifier.tres<>uid://c88oaxmpcqjia::::res://Inventory System/Items/Ammo/9mm_bullet.tres<>res://Inventory System/Inventory/SlotData.cs<>res://Audio/Sound System/Sound.cs<>res://Inventory System/Inventory/Inventory.cs<>uid://cpldvusbsd5qi::::res://Audio/SFX/Step SFX/dirt_step.mp3<>res://Inventory System/Inventory/InventoryData.cs<>uid://dudxuu3d86v7x::::res://Inventory System/Items/Weapons/Fists.tres<>uid://cxjba712i3obi::::res://Inventory System/InventoryUI/inventoryUI.tscn<>res://Inventory System/Inventory/InventoryManager.cs<>uid://fdhuxr6mpru0::::res://Inventory System/InventoryUI/quantity_selector.tscn<>uid://cn3uuptsj0lx7::::res://Weapon System/UI/reload_bar.tscn<>res://Player/UImanager.cs<>res://Scripts/Utility/Follow.cs<>uid://dlapkiauk1j8w::::res://Prefabs/humanoid_mesh.tscn<>res://Audio/Sound System/SoundEmitter.cs
+enemy.tscn::PackedScene/PackedScene::7788955083483485993::1732176773::0::1::::<><><>0<>0<><>::res://NPC/CharacterSheet.cs<>res://Player/CharacterController.cs<>res://NPC/NPC_UImanager.cs<>uid://bxg62b71k5pvh::::res://NPC/npc_ui_bars.tscn<>uid://bv40xnrbhcyhj::::res://Scripts/RPG System/Status Effects/sprint_modifier.tres<>res://Scripts/AnimationController.cs<>uid://dhebice7btoit::::res://Scripts/RPG System/Faction System/Factions/enemy_faction.tres<>res://Scripts/RPG System/WeaponManager.cs<>uid://dfoic5sjcpjgm::::res://Scripts/RPG System/Status Effects/crouch_modifier.tres<>res://Inventory System/Inventory/Inventory.cs<>uid://cionnbk2veef0::::res://Scripts/RPG System/Status Effects/strafe_modifier.tres<>uid://c88oaxmpcqjia::::res://Inventory System/Items/Ammo/9mm_bullet.tres<>res://Audio/Sound System/Sound.cs<>res://Inventory System/Inventory/SlotData.cs<>uid://cpldvusbsd5qi::::res://Audio/SFX/Step SFX/dirt_step.mp3<>uid://pt3fm0jtxe4b::::res://NPC/Personalities/tempered.tres<>uid://d0idws5tqdhh1::::res://NPC/Move States/Chase.tres<>uid://dl6ykc7s570w2::::res://Inventory System/Items/Weapons/Remmington.tres<>res://Inventory System/Inventory/InventoryData.cs<>uid://cw36efgcxml2k::::res://NPC/Move States/Strafe.tres<>res://NPC/NPC_AI.cs<>uid://bpemer0fwpbhm::::res://NPC/Move States/Flee.tres<>res://Scripts/Utility/Follow.cs<>res://Scripts/RPG System/Stat/StatModifier.cs<>res://NPC/NPC_pathfinding.cs<>uid://dlapkiauk1j8w::::res://Prefabs/humanoid_mesh.tscn<>uid://dudxuu3d86v7x::::res://Inventory System/Items/Weapons/Fists.tres<>uid://b1gbdcdmjmr82::::res://Prefabs/Body Parts/xbot_joints.tscn<>uid://b2lxrjg3kd4g6::::res://Prefabs/Body Parts/xbot_surface.tscn<>res://Audio/Sound System/SoundEmitter.cs
+floor.tscn::PackedScene/PackedScene::6515606891300748544::1739443153::0::1::::<><><>0<>0<><>::res://Scripts/Utility/SizeTool.cs<>uid://dq3qdtmrvrtvh::::res://Textures/Terrain/Grass.jpg
+humanoid_mesh.tscn::PackedScene/PackedScene::7932268365038111756::1732176774::0::1::::<><><>0<>0<><>::res://MeshSelection.cs<>uid://i40jmwkpjd68::::res://Prefabs/weapon.tscn<>uid://bigdahuieftjx::::res://Prefabs/Body Parts/ybot_joints.tscn<>uid://bdqrwkwr8ugcn::::res://Prefabs/Body Parts/ybot_surface.tscn<>uid://co71tdgvl6dcv::::res://Animations/Humanoid/Unarmed/crouch_idle.res<>uid://bxgk26f8akgk6::::res://Animations/Humanoid/Unarmed/crouched_walk.res<>res://Audio/Sound System/SoundEmitter.cs<>uid://dn85r40glognj::::res://Animations/Humanoid/Unarmed/idle.res<>uid://c1266ib077lp6::::res://Animations/Humanoid/Unarmed/jump.res<>uid://bd5w2lyqpast2::::res://Animations/Humanoid/Unarmed/rifle_aim.res<>uid://mw8618ayuvmr::::res://Animations/Humanoid/Unarmed/rifle_idle.res<>uid://34tyxyr0cjoh::::res://Animations/Humanoid/Unarmed/run.res<>uid://b38bb7w2gbhhk::::res://Animations/Humanoid/Unarmed/sprint.res<>uid://cqtten35nauvv::::res://Animations/Humanoid/Unarmed/tpose.res<>uid://dbpj6ijncgyod::::res://Animations/Humanoid/Libraries/pistol_anim.glb<>uid://ygm1o02xa3io::::res://Animations/Humanoid/Rifle/rifle_crouching_idle.res<>uid://bawimqwgbcp7j::::res://Animations/Humanoid/Rifle/rifle_crouching_walk_backward.res<>uid://c6grtm2b45l4u::::res://Animations/Humanoid/Fists/punch3.res<>uid://dpc084vlg7k0c::::res://Animations/Humanoid/Fists/punch1.res<>uid://chs2pnx56ilyl::::res://Animations/Humanoid/Rifle/rifle_crouching_walk_backward_left.res<>uid://dnvtodemgsrdk::::res://Animations/Humanoid/Fists/punch2.res<>uid://g5o1c5yh4n0c::::res://Animations/Humanoid/Rifle/rifle_crouching_walk_backward_right.res<>uid://pfbppc8xrpdd::::res://Animations/Humanoid/Fists/fist_standing_backward.res<>uid://0573ghfe5ar3::::res://Animations/Humanoid/Rifle/rifle_crouching_walk_forward.res<>uid://b1166007v5sj2::::res://Animations/Humanoid/Rifle/rifle_crouching_walk_forward_left.res<>uid://bovnxm377f6x6::::res://Animations/Humanoid/Fists/fist_standing_backward_left.res<>uid://c5qr8qbad3rkt::::res://Animations/Humanoid/Fists/fist_standing_backward_right.res<>uid://epq8gv56ve21::::res://Animations/Humanoid/Rifle/rifle_crouching_walk_forward_right.res<>uid://fcuhqxvi4jnl::::res://Animations/Humanoid/Rifle/rifle_crouching_walk_left.res<>uid://b5qqplq5tuuik::::res://Animations/Humanoid/Fists/fist_standing_forward.res<>uid://b40d1scayldq8::::res://Animations/Humanoid/Fists/fist_standing_forward_left.res<>uid://bmpcbqo172x3e::::res://Animations/Humanoid/Rifle/rifle_crouching_walk_right.res<>uid://b1u53dt0wxadu::::res://Animations/Humanoid/Fists/fist_standing_forward_right.res<>uid://bv6l3brccmg7g::::res://Animations/Humanoid/Rifle/rifle_idle.res<>uid://c0qtkv14nni7v::::res://Animations/Humanoid/Fists/fist_standing_idle.res<>uid://byekmx3oom6l::::res://Animations/Humanoid/Rifle/rifle_jog.res<>uid://byjx7vtjathha::::res://Animations/Humanoid/Fists/fist_standing_left.res<>uid://7h2w1nkkbymu::::res://Animations/Humanoid/Rifle/rifle_sprint.res<>uid://cvy2sbbrsgt5p::::res://Animations/Humanoid/Fists/fist_standing_right.res<>uid://cgck3434n41mp::::res://Animations/Humanoid/Rifle/rifle_standing_idle.res<>uid://dwjmqp1p7x5av::::res://Animations/Humanoid/Rifle/rifle_walk_backward.res<>uid://dv6318o743oek::::res://Animations/Humanoid/Fists/fist_crouching_backward.res<>uid://buhprhripuv7p::::res://Animations/Humanoid/Fists/fist_crouching_backward_left.res<>uid://b7puont250wba::::res://Animations/Humanoid/Rifle/rifle_walk_backward_left.res<>uid://0207dwxksuc6::::res://Animations/Humanoid/Fists/fist_crouching_backward_right.res<>uid://dwrbm64osvlcb::::res://Animations/Humanoid/Rifle/rifle_walk_backward_right.res<>uid://bvwh5035n2baj::::res://Animations/Humanoid/Fists/fist_crouching_forward.res<>uid://hul67led6cf7::::res://Animations/Humanoid/Rifle/rifle_walk_forward.res<>uid://b2fscbkfhpcet::::res://Animations/Humanoid/Fists/fist_crouching_forward_left.res<>uid://bv4luxjcdkyt2::::res://Animations/Humanoid/Rifle/rifle_walk_forward_left.res<>uid://g13h41provud::::res://Animations/Humanoid/Rifle/rifle_walk_forward_right.res<>uid://cxgxonugffb44::::res://Animations/Humanoid/Fists/fist_crouching_forward_right.res<>uid://5g0plo5yw3af::::res://Animations/Humanoid/Rifle/rifle_walk_left.res<>uid://cxokp5kyc0s81::::res://Animations/Humanoid/Fists/fist_crouching_idle.res<>uid://ckknrprou5w01::::res://Animations/Humanoid/Fists/fist_crouching_left.res<>uid://dsu8qlif3m0fj::::res://Animations/Humanoid/Rifle/rifle_walk_right.res<>uid://jm4bhqocgdwk::::res://Animations/Humanoid/Fists/fist_crouching_right.res<>uid://ccvpkau07es34::::res://Animations/Humanoid/Fists/fist_draw.res<>uid://bfc31g2k6d4mg::::res://Animations/Humanoid/Rifle/draw_rifle.res
+weapon.tscn::PackedScene/PackedScene::622912365676954691::1729098187::0::1::::<><><>0<>0<><>::
+::res://Prefabs/Body Parts/::1722519200
+xbot_joints.tscn::PackedScene/PackedScene::4223783069419640945::1722519184::0::1::::<><><>0<>0<><>::
+xbot_surface.tscn::PackedScene/PackedScene::4305654949809329559::1722519200::0::1::::<><><>0<>0<><>::
+ybot_joints.tscn::PackedScene/PackedScene::2960500249228605053::1722519026::0::1::::<><><>0<>0<><>::
+ybot_surface.tscn::PackedScene/PackedScene::2631089295051585209::1722519050::0::1::::<><><>0<>0<><>::
+::res://Prefabs/Hitbox/::1732176774
+hitbox.tscn::PackedScene/PackedScene::7428822426966778348::1732176774::0::1::::<><><>0<>0<><>::res://Scripts/Hitbox/Hitbox.cs
+::res://Prefabs/Projectiles/::1732176773
+bullet_projectile.tscn::PackedScene/PackedScene::2108843009132634877::1732176773::0::1::::<><><>0<>0<><>::res://Scripts/Projectile/Projectile_bullet.cs
+hitscan_projectile.tscn::PackedScene/PackedScene::5917613121939264420::1722963455::0::1::::<><><>0<>0<><>::res://Scripts/Projectile/Projectile_hitscan.cs
+::res://Resources/::1716826847
+::res://Resources/Weapons/::1718113202
+::res://Scenes/::1732176773
+test_scene.tscn::PackedScene/PackedScene::6921516232164352878::1732176773::0::1::::<><><>0<>0<><>::res://Scripts/camera.cs<>uid://dwv8ggk75ut8e::::res://Prefabs/character.tscn<>uid://cy3hdgfgpf8kq::::res://Prefabs/floor.tscn<>uid://cxjba712i3obi::::res://Inventory System/InventoryUI/inventoryUI.tscn<>uid://di8a7m2ap1fxh::::res://Prefabs/enemy.tscn<>uid://cah0bx4hdhmd6::::res://Player/player_ui.tscn<>res://Scripts/RPG System/Faction System/Faction.cs
+::res://Scripts/::1756805655
+AnimationController.cs::CSharpScript/CSharpScript::1716301792074782515::1731575445::0::1::::<>Node<><>0<>0<><>::
+BulletManager.cs::CSharpScript/CSharpScript::3922929695119342624::1726158837::0::1::::<>Node<><>0<>0<><>::
+camera.cs::CSharpScript/CSharpScript::5997165891721238295::1730988939::0::1::::<>Node3D<><>0<>0<><>::
+CombatManager.cs::CSharpScript/CSharpScript::1398253013528287732::1731575337::0::1::::<>Node<><>0<>0<><>::
+EnvironmentQuery.cs::CSharpScript/CSharpScript::4768285509064338157::1731575311::0::1::::<>Node<><>0<>0<><>::
+Game.cs::CSharpScript/CSharpScript::2190252365402685949::1730989827::0::1::::Game<>Node<><>0<>0<><>::
+TimerBar.cs::CSharpScript/CSharpScript::5256749411489946361::1722331165::0::1::::<>Control<><>0<>0<><>::
+::res://Scripts/Hitbox/::1756805655
+Hitbox.cs::CSharpScript/CSharpScript::1647665852097306881::1729158633::0::1::::<>Area3D<><>0<>0<><>::
+::res://Scripts/Projectile/::1756805655
+Projectile.cs::CSharpScript/CSharpScript::3531805508226798892::1730124858::0::1::::<>Node3D<><>0<>0<><>::
+Projectile_bullet.cs::CSharpScript/CSharpScript::6487989514927540702::1730126014::0::1::::<>Node3D<><>0<>0<><>::
+Projectile_hitscan.cs::CSharpScript/CSharpScript::1430401351253155189::1723980558::0::1::::<>Node3D<><>0<>0<><>::
+::res://Scripts/RPG System/::1756805655
+AttackInfo.cs::CSharpScript/CSharpScript::4547110798980446147::1728913739::0::1::::AttackInfo<>Resource<><>0<>0<><>::
+CharacterStatus.cs::CSharpScript/CSharpScript::4807605773772932085::1723972222::0::1::::<>Node<><>0<>0<><>::
+StatusEffect.cs::CSharpScript/CSharpScript::4216892657858900491::1723978664::0::1::::<>Node<><>0<>0<><>::
+WeaponManager.cs::CSharpScript/CSharpScript::5390161530335684691::1731575409::0::1::::<>Node<><>0<>0<><>::
+::res://Scripts/RPG System/Faction System/::1756805655
+Faction.cs::CSharpScript/CSharpScript::7969449802693821632::1724059053::0::1::::Faction<>Resource<><>0<>1<><>::
+FactionManager.cs::CSharpScript/CSharpScript::1518100607480142919::1730975974::0::1::::<>Node<><>0<>0<><>::
+::res://Scripts/RPG System/Faction System/Factions/::1739443154
+enemy_faction.tres::Resource/Faction::7658916583587725699::1739443154::0::1::::<><><>0<>0<><>::res://Scripts/RPG System/Faction System/Faction.cs
+player_faction.tres::Resource/Faction::3803979222154879484::1723019049::0::1::::<><><>0<>0<><>::res://Scripts/RPG System/Faction System/Faction.cs
+::res://Scripts/RPG System/Stat/::1756805655
+Stat.cs::CSharpScript/CSharpScript::5516292227146262342::1730360822::0::1::::Stat<>Resource<><>0<>0<><>::
+StatModifier.cs::CSharpScript/CSharpScript::905298419844133590::1720620394::0::1::::StatModifier<>Resource<><>0<>0<><>::
+::res://Scripts/RPG System/Status Effects/::1756805655
+crouch_modifier.tres::Resource/StatModifier::7539598469275418932::1723979717::0::1::::<><><>0<>0<><>::res://Scripts/RPG System/Stat/StatModifier.cs
+ModStat.cs::CSharpScript/CSharpScript::411692276546797449::1723978623::0::1::::<>Node<><>0<>0<><>::
+sprint_modifier.tres::Resource/StatModifier::3921813062158612151::1723979717::0::1::::<><><>0<>0<><>::res://Scripts/RPG System/Stat/StatModifier.cs
+strafe_modifier.tres::Resource/StatModifier::5364066010500401571::1728117907::0::1::::<><><>0<>0<><>::res://Scripts/RPG System/Stat/StatModifier.cs
+::res://Scripts/Utility/::1756805655
+Follow.cs::CSharpScript/CSharpScript::8958417495928244563::1722607712::0::1::::<>Node3D<><>0<>0<><>::
+ScaledTimer.cs::CSharpScript/CSharpScript::3365402131476162854::1729513520::0::1::::<>Node<><>0<>0<><>::
+SizeTool.cs::CSharpScript/CSharpScript::6782767465535455749::1723971012::0::1::::<>Node3D<><>0<>1<><>::
+::res://Textures/::1716826848
+::res://Textures/Terrain/::1756805656
+Grass.jpg::CompressedTexture2D/CompressedTexture2D::8341063972949934997::1715801356::1756805656::1::::<><><>0<>0<>dd484689dde421dec834b136e007264b<>res://.godot/imported/Grass.jpg-a9a566df1941711e6f6d9dab7f141b4e.s3tc.ctex::
+::res://Weapon System/::1730390010
+::res://Weapon System/UI/::1729434514
+reload_bar.tscn::PackedScene/PackedScene::5744349785560120882::1729434514::0::1::::<><><>0<>0<><>::res://Scripts/TimerBar.cs
+::res://Weapon System/Weapon Animations/::1756805655
+fist_animations.tres::Resource/WeaponAnimations::5422436731771525605::1739443154::0::1::::<><><>0<>0<><>::res://Weapon System/Weapon Animations/WeaponAnimations.cs
+rifle_animations.tres::Resource/WeaponAnimations::8765734343042349431::1726469970::0::1::::<><><>0<>0<><>::res://Weapon System/Weapon Animations/WeaponAnimations.cs
+WeaponAnimations.cs::CSharpScript/CSharpScript::5238258642424313320::1728913749::0::1::::WeaponAnimations<>Resource<><>0<>0<><>::
+::res://Weapon System/Weapon Sounds/::1756805655
+WeaponSound.cs::CSharpScript/CSharpScript::4218742865976844771::1730644129::0::1::::WeaponSound<>Resource<><>0<>0<><>::

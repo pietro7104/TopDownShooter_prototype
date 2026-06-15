@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "ALMRAK2Ynh0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\utente\\Desktop\\Godot Games\\Systems of Entropy\\Systems Of Entropy.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\utente\\.nuget\\packages\\godot.sourcegenerators\\4.4.0\\godot.sourcegenerators.4.4.0.nupkg.sha512",
+    "C:\\Users\\utente\\.nuget\\packages\\godotsharp\\4.4.0\\godotsharp.4.4.0.nupkg.sha512",
+    "C:\\Users\\utente\\.nuget\\packages\\godotsharpeditor\\4.4.0\\godotsharpeditor.4.4.0.nupkg.sha512"
+  ],
+  "logs": []
+}

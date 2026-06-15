@@ -1,0 +1,10 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://dtnb3wa8ahbfh"]
+
+[ext_resource type="Script" uid="uid://bk1cqxmosgau0" path="res://Player/Movement States/MovementState.cs" id="1_v4u38"]
+
+[resource]
+script = ExtResource("1_v4u38")
+id = 0
+acceleration = 0.0
+speed = 0.0
+animationSpeed = 1.0

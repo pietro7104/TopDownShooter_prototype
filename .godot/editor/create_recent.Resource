@@ -1,0 +1,11 @@
+SurfaceCollection
+WeaponAnimations
+Weapon
+Personality
+NPCMoveState
+AudioEffectLowShelfFilter
+StatModifier
+Faction
+Item
+InventoryData
+Resource

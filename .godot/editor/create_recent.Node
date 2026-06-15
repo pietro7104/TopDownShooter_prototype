@@ -1,0 +1,14 @@
+AudioStreamPlayer3D
+AudioListener3D
+ProgressBar
+GraphEdit
+PhysicalBone3D
+CollisionShape3D
+MeshInstance3D
+Area3D
+Label
+BoneAttachment3D
+ShapeCast3D
+Button
+TextEdit
+Control

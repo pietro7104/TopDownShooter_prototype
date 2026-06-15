@@ -1,0 +1,18 @@
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\bin\Debug\Systems Of Entropy.deps.json
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\bin\Debug\Systems Of Entropy.runtimeconfig.json
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\bin\Debug\Systems Of Entropy.dll
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\bin\Debug\Systems Of Entropy.pdb
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\bin\Debug\GodotSharp.dll
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\bin\Debug\GodotSharpEditor.dll
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\obj\Debug\Systems Of Entropy.csproj.AssemblyReference.cache
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\obj\Debug\Systems Of Entropy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\obj\Debug\Systems Of Entropy.AssemblyInfoInputs.cache
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\obj\Debug\Systems Of Entropy.AssemblyInfo.cs
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\obj\Debug\Systems Of Entropy.csproj.CoreCompileInputs.cache
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\obj\Debug\Systems Of Entropy.dll
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\obj\Debug\refint\Systems Of Entropy.dll
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\obj\Debug\Systems Of Entropy.pdb
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\obj\Debug\Systems Of Entropy.genruntimeconfig.cache
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\obj\Debug\ref\Systems Of Entropy.dll
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\obj\Debug\Systems Of Entropy.sourcelink.json
+C:\Users\utente\Desktop\Godot Games\Systems of Entropy\.godot\mono\temp\obj\Debug\Systems .207700B6.Up2Date
